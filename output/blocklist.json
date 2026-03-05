@@ -1,0 +1,27 @@
+[
+    {
+        "indicator": "8.8.8.8",
+        "count": 1,
+        "severity": "LOW"
+    },
+    {
+        "indicator": "192.168.1.10",
+        "count": 1,
+        "severity": "LOW"
+    },
+    {
+        "indicator": "malicious-site.com",
+        "count": 1,
+        "severity": "LOW"
+    },
+    {
+        "indicator": "bad-domain.net",
+        "count": 1,
+        "severity": "LOW"
+    },
+    {
+        "indicator": "http://malicious-site.com",
+        "count": 1,
+        "severity": "LOW"
+    }
+]

@@ -1,0 +1,5 @@
+8.8.8.8
+8.8.8.8
+192.168.1.10
+http://malicious-site.com
+bad-domain.net

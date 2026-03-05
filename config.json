@@ -1,0 +1,7 @@
+{
+  "feeds": [
+    "feeds/sample_ips.txt"
+  ],
+  "output_dir": "output",
+  "correlation_threshold": 3
+}

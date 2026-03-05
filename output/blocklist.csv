@@ -1,0 +1,6 @@
+indicator,count,severity
+8.8.8.8,1,LOW
+192.168.1.10,1,LOW
+malicious-site.com,1,LOW
+bad-domain.net,1,LOW
+http://malicious-site.com,1,LOW
